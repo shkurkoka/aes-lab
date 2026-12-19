@@ -1,0 +1,12 @@
+{"ts": "2026-12-18T23:57:47Z", "level": "INFO", "msg": "key_new", "event": "finish", "key_id": "0dcf92953619aad0", "label": "default", "key_bits": 256}
+{"ts": "2026-12-18T23:59:25Z", "level": "INFO", "msg": "enc", "event": "start", "mode": "GCM", "file": "data\\sample.txt", "size_bytes": 37, "key_id": "0dcf92953619aad0"}
+{"ts": "2026-12-18T23:59:25Z", "level": "INFO", "msg": "enc", "event": "finish", "mode": "GCM", "file": "outputs\\sample.gcm.enc", "size_bytes": 37, "out_bytes": 178, "sec": 0.0019, "taglen": 16, "key_id": "0dcf92953619aad0"}
+{"ts": "2026-12-19T00:00:09Z", "level": "INFO", "msg": "dec", "event": "start", "mode": "GCM", "file": "outputs\\sample.gcm.enc", "size_bytes": 178, "key_id": "0dcf92953619aad0"}
+{"ts": "2026-12-19T00:00:09Z", "level": "INFO", "msg": "dec", "event": "finish", "mode": "GCM", "file": "outputs\\sample.gcm.dec", "size_bytes": 37, "sec": 0.0017, "tag_valid": true, "key_id": "0dcf92953619aad0"}
+{"ts": "2026-12-19T00:00:49Z", "level": "INFO", "msg": "enc", "event": "start", "mode": "CBC-HMAC", "file": "data\\sample.txt", "size_bytes": 37, "key_id": "0dcf92953619aad0"}
+{"ts": "2026-12-19T00:00:49Z", "level": "INFO", "msg": "enc", "event": "finish", "mode": "CBC-HMAC", "file": "outputs\\sample.cbc.enc", "size_bytes": 37, "out_bytes": 233, "sec": 0.0022, "taglen": 32, "key_id": "0dcf92953619aad0"}
+{"ts": "2026-12-19T00:01:06Z", "level": "INFO", "msg": "dec", "event": "start", "mode": "CBC-HMAC", "file": "outputs\\sample.cbc.enc", "size_bytes": 233, "key_id": "0dcf92953619aad0"}
+{"ts": "2026-12-19T00:01:06Z", "level": "INFO", "msg": "dec", "event": "finish", "mode": "CBC-HMAC", "file": "outputs\\sample.cbc.dec", "size_bytes": 37, "sec": 0.0126, "tag_valid": true, "key_id": "0dcf92953619aad0"}
+{"ts": "2026-12-19T00:02:05Z", "level": "ERROR", "msg": "dec", "event": "err", "file": "outputs\\sample.gcm.enc.tag.tampered", "mode": "GCM", "tag_valid": false, "error": "InvalidTag", "tamper_test": true}
+{"ts": "2026-12-19T00:02:33Z", "level": "ERROR", "msg": "dec", "event": "err", "file": "outputs\\sample.cbc.enc.ciphertext.tampered", "mode": "CBC", "tag_valid": false, "error": "InvalidSignature", "tamper_test": true}
+{"ts": "2026-12-19T00:03:19Z", "level": "INFO", "msg": "key_revoke", "event": "finish", "key_id": "0dcf92953619aad0", "label": "default"}

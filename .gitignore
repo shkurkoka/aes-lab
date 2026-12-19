@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+data/*.bin
+outputs/*.bin
+outputs/*.enc
+outputs/*.dec
+outputs/*.tampered
+keystore.json
